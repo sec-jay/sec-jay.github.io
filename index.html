@@ -31,6 +31,15 @@ a{color:#125983;text-underline-offset:3px}
 .section ul{padding-inline-start:1.25em}
 .section li+li{margin-top:6px}
 @media(max-width:720px){.shell{padding-top:26px}.lang-panel{grid-template-columns:minmax(0,1fr);gap:22px}.hero{position:static}}
+
+.paper-card{margin:14px 0;padding:18px 20px;border:1px solid #dce6ef;border-radius:12px;background:#f8fafc}
+.paper-card h3{margin:10px 0 8px}
+.paper-card p{margin:4px 0}
+.paper-status{display:inline-block;padding:2px 10px;border-radius:999px;font-size:.85rem;font-weight:700}
+.paper-status.published{background:#dff3e7;color:#155b36}
+.paper-status.review{background:#fff0cf;color:#734800}
+.paper-meta{font-size:.92rem;color:#465e73}
+@media(max-width:480px){.paper-card{padding:14px}}
 </style>
 </head>
 <body>
@@ -125,14 +134,16 @@ a{color:#125983;text-underline-offset:3px}
                     </section>
 <section class="section" id="zh-featured">
     <h2>代表工作</h2>
-    <article class="card">
+    <article class="paper-card">
+        <span class="paper-status published">已录用并发表</span>
         <h3><a href="https://doi.org/10.1109/jiot.2026.3725662">Hyperspherical Embedding With Out-of-Distribution Detection for Open-Set Malware Family Classification</a></h3>
-        <p><strong>已录用并发表</strong> · <em>IEEE Internet of Things Journal</em>, 13(21), 49499–49518 (2026)</p>
+        <p class="paper-meta"><em>IEEE Internet of Things Journal</em>, 13(21), 49499–49518 (2026)</p>
         <p>DOI: 10.1109/JIOT.2026.3725662</p>
     </article>
-    <article class="card" id="zh-papers">
+    <article class="paper-card" id="zh-papers">
+        <span class="paper-status review">审稿中</span>
         <h3>ES-CGAN: An Evolutionary Strategy-Enhanced Conditional GAN for High-Evasion and Low-Trace Adversarial Malware Generation</h3>
-        <p><strong>审稿中</strong> · <em>IEEE Transactions on Network Science and Engineering</em></p>
+        <p class="paper-meta"><em>IEEE Transactions on Network Science and Engineering</em></p>
         <p>Regular Paper Submission: Area 3 – Computer Networks</p>
     </article>
 </section>
@@ -240,14 +251,16 @@ a{color:#125983;text-underline-offset:3px}
                     </section>
 <section class="section" id="en-featured">
     <h2>Featured Work</h2>
-    <article class="card">
+    <article class="paper-card">
+        <span class="paper-status published">Accepted and published</span>
         <h3><a href="https://doi.org/10.1109/jiot.2026.3725662">Hyperspherical Embedding With Out-of-Distribution Detection for Open-Set Malware Family Classification</a></h3>
-        <p><strong>Accepted and published</strong> · <em>IEEE Internet of Things Journal</em>, 13(21), 49499–49518 (2026)</p>
+        <p class="paper-meta"><em>IEEE Internet of Things Journal</em>, 13(21), 49499–49518 (2026)</p>
         <p>DOI: 10.1109/JIOT.2026.3725662</p>
     </article>
-    <article class="card" id="en-papers">
+    <article class="paper-card" id="en-papers">
+        <span class="paper-status review">Under review</span>
         <h3>ES-CGAN: An Evolutionary Strategy-Enhanced Conditional GAN for High-Evasion and Low-Trace Adversarial Malware Generation</h3>
-        <p><strong>Under review</strong> · <em>IEEE Transactions on Network Science and Engineering</em></p>
+        <p class="paper-meta"><em>IEEE Transactions on Network Science and Engineering</em></p>
         <p>Regular Paper Submission: Area 3 – Computer Networks</p>
     </article>
 </section>
